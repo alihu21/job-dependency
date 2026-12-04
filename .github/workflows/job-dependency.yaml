@@ -12,12 +12,14 @@ jobs:
             - name: Build
               run: echo " Building the project..."
     test:
+        needs: build
         runs-on: ubuntu-latest
         steps:
             - name: Test
               run: echo "Running tests...."
     
     deploy:
+        needs: test
         runs-on: ubuntu-latest
         steps:
             - name: Deploy
