@@ -6,12 +6,12 @@ on:
 jobs:
     build:
         runs-on: ubuntu-latest
-        if: github.ref == 'refs/heads/main'
         steps:
             - name: Build
               run: echo " Building the project..."
     test:
         runs-on: ubuntu-latest
+        if: github.ref == 'refs/heads/main'
         steps:
             - name: Test
               run: echo "Running tests...."
