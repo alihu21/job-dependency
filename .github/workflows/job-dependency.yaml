@@ -10,15 +10,15 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: Build
-              run: echo " Building the project"
+              run: echo " Building the project..."
     test:
         runs-on: ubuntu-latest
         steps:
             - name: Test
-              run: echo "Running tests"
+              run: echo "Running tests...."
     
     deploy:
         runs-on: ubuntu-latest
         steps:
             - name: Deploy
-              run: echo "Deploying the project"
+              run: echo "Deploying the project...."
