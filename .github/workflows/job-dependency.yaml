@@ -12,15 +12,14 @@ jobs:
             - name: Build
               run: echo " Building the project..."
     test:
-        needs: build
         runs-on: ubuntu-latest
         steps:
             - name: Test
               run: echo "Running tests...."
     
     deploy:
-        needs: [build, test]
         runs-on: ubuntu-latest
+        if: github.ref == 'refs/heads/main'
         steps:
             - name: Deploy
               run: echo "Deploying the project...."
